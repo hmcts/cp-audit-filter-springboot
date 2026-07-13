@@ -138,6 +138,7 @@ tasks.register('integrationTest', Test) {
 tasks.named('check') { dependsOn tasks.named('integrationTest') }
 
 /** ========= PMD ========= */
+pmd { toolVersion = "6.55.0" }
 tasks.withType(Pmd).configureEach {
     reports { xml.required.set(true); html.required.set(true) }
 }
